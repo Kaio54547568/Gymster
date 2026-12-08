@@ -4,6 +4,14 @@
   "outputDirectory": "frontend/dist",
   "rewrites": [
     {
+      "source": "/api/training-requests",
+      "destination": "/api/training-requests/index"
+    },
+    {
+      "source": "/api/claude/messages",
+      "destination": "/api/ai/claude"
+    },
+    {
       "source": "/speech/:path*",
       "destination": "https://speech-service-placeholder.com/:path*"
     },
